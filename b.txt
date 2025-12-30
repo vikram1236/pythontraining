@@ -1,0 +1,2 @@
+First Line in b.txt
+Second Line in b.txt
